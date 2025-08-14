@@ -1,0 +1,4 @@
+pdf-merger TRUE
+ds_c FALSE
+python_easy_docker_compose FALSE
+python_eggs FALSE
